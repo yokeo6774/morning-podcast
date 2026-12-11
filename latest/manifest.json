@@ -1,1 +1,13 @@
-{"date": "2026-12-10", "title": "早间播报 12月10日", "duration_secs": 92, "mp3_bytes": 739277, "total_b64_chars": 985704, "files": ["part-00.b64"]}
+{
+  "date": "2026-12-11",
+  "title": "早间播报 12月11日",
+  "duration_secs": 310,
+  "mp3_bytes": 2482061,
+  "total_b64_chars": 3309416,
+  "files": [
+    "part-00.b64",
+    "part-01.b64",
+    "part-02.b64",
+    "part-03.b64"
+  ]
+}
