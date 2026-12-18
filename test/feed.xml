@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>早晚知道测试</title>
+    <link>https://github.com/yokeo6774/morning-podcast</link>
+    <description>流媒体速度诊断测试源：与 R2 正式源同一期音频，改走 GitHub 存放，比较板子播放是否流畅。</description>
+    <language>zh-CN</language>
+    <itunes:author>Yokeo</itunes:author>
+    <itunes:image href="https://pub-79f3b884422f49ea87314935b58578f4.r2.dev/podcast/cover.jpg"/>
+    <image>
+      <url>https://pub-79f3b884422f49ea87314935b58578f4.r2.dev/podcast/cover.jpg</url>
+      <title>早晚知道测试</title>
+      <link>https://github.com/yokeo6774/morning-podcast</link>
+    </image>
+    <item>
+      <title>早间播报 12月18日（GitHub 测试）</title>
+      <description>诊断测试：同一期 64kbps MP3，音频存放在 GitHub，与 R2 源对比播放流畅度。</description>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0800</pubDate>
+      <guid isPermaLink="false">zaowanzhidao-test-2026-12-18</guid>
+      <enclosure url="https://raw.githubusercontent.com/yokeo6774/morning-podcast/main/test/2026-12-18.mp3" length="5513395" type="audio/mpeg"/>
+      <itunes:duration>688</itunes:duration>
+    </item>
+  </channel>
+</rss>
